@@ -1,0 +1,7 @@
+{
+  "name": "Liga Panificadora Moz",
+  "description": "Plataforma oficial de associação para trabalhadores e patrões do setor de panificação em Moçambique, com verificação de identidade e recursos profissionais.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
